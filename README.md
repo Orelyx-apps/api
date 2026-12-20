@@ -4,7 +4,7 @@ The public read API of [Orelyx](https://orelyx.vercel.app) at **`https://orelyx.
 Orelyx with its live price, the busiest Uniswap v4 pools of Robinhood Chain, candles for one pool, the Launcher's
 parameters read from the chain and a health report.
 
-Every route here is a `GET`, needs no key and answers JSON. Block numbers travel as strings because JSON numbers cannot
+Every route here is a `GET`, needs no key and answers JSON. Errors answer `{ "error": "..." }` with a 4xx or 5xx status. Block numbers travel as strings because JSON numbers cannot
 hold every block number safely.
 
 ## Examples (no dependencies)
@@ -173,11 +173,8 @@ The status is 200 when `ok` is `true` and 503 when not.
 
 ## Related
 
-| Repository | What it holds |
-| :--- | :--- |
-| [docs](https://github.com/Orelyx-apps/docs) | How Orelyx works |
-| [interfaces](https://github.com/Orelyx-apps/interfaces) | The ABIs and the contract addresses |
+[docs](https://github.com/Orelyx-apps/docs) (how Orelyx works) · [interfaces](https://github.com/Orelyx-apps/interfaces) (ABIs and addresses) · [contracts](https://github.com/Orelyx-apps/contracts) (the Launcher's source)
 
 ## License
 
-[MIT](LICENSE)
+MIT
